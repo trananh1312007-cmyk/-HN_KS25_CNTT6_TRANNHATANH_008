@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+nav {
+  background-color: #1a1a1a;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+nav a {
+    color: #f0f0f0;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav a:hover {
+    color: #df6c08;
+    text-decoration: underline;
+}
+
+header {
+    background-color: #333333;
+    color: white;
+    padding: 40px 0;
+    text-align: center;
+}
+header h1 {
+    margin: 0;
+    font-size: 36px;
+}
+header h2 {
+    margin: 10px 0 0 0;
+    font-size: 24px;
+    font-weight: normal;
+}
+header h6 {
+    margin: 10px 0 0 0;
+    font-size: 18px;
+    font-weight: normal;
+}
+section.introduction {
+    background-color: #f4f4f4;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 8px;
+}
+section.introduction .intro-title {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+section.introduction .intro-item {
+    font-size: 18px;
+    margin: 8px 0;
+}
+div {
+    margin: 20px;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+table, th, td {
+    border: 1px solid #ddd;
+}
+th, td {
+    padding: 12px;
+    text-align: left;
+}
+th {
+    background-color: #f4f4f4;
+}
+form input, form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+form input[type="submit"] {
+    background-color: #4e4d4c;
+    color: white;
+
+}
+form input[type="submit"]:hover {
+    background-color: #555555;
+}
+.highlight {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+.footer {
+    background-color: #333333;
+    color: white;
+    text-align: center;
+    padding: 1% 0;
+    margin-top: 10px;
+    border-radius: 8px;
+}
+</style>
+
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="">Trang chủ</a>
+            <a href="#">Dịch vụ </a>
+            <a href="#">Bảng giá</a>
+            <a href="#">Liên hệ</a>
+        </nav>
+        <h1> Garage Ô tô Chuyên NGhiệp Chăm Sóc Xe Tận Tâm  </h1>
+        <h6> Dịch vụ sửa chữa , bảo dưỡng xe hơi với đội ngũ kỹ thuật giàu kinh nghiệm</h6>
+        <nav >
+            <div style="margin-top: 10px;">
+            <a href="#"> Xem Dịch Vụ </a>
+            <a href="#"> Đặt Lịch Ngay</a>
+            </div>
+
+    </header>
+    <section class="introduction">
+        <div class="container">
+            <h3 class="intro-title">🚗 Giới Thiệu</h3><hr>
+            <div class="intro-content">
+                <p class="intro-item">⏰ <strong>Giờ làm việc:</strong> 7:00 - 19:00 (Thứ 2 - Chủ nhật)</p>
+                <p class="intro-item">📍 <strong>Địa điểm:</strong> 456 Đường Lê Văn Việt, Quận 9, TP.HCM</p>
+                <p class="intro-text">
+                    AutoCare Garage là trung tâm sửa chữa và bảo dưỡng ô tô uy tín với hơn 15 năm kinh nghiệm. 
+                    Chúng tôi cam kết mang đến dịch vụ chất lượng cao với giá cả hợp lý, sử dụng phụ tùng chính hãng 
+                    và đội ngũ kỹ thuật viên được đào tạo chuyên nghiệp.
+                </p>
+            </div>
+        </div>
+    </section>
+    <div class="highlight">
+        <h2>Dịch vụ của chúng tôi </h2>
+        <ul>
+            <strong>🔧Sửa chữa động cơ </strong>
+            <p>chuẩn đoán và sửa chữa mọi vấn đề về đông cơ số hộp </p>
+            <strong>🛠️Bảo dưỡng định kì</strong>
+            <p>kiểm tra và bảo dưỡng xe theo lịch trình định kỳ</p>
+            <strong>🎨Sơn & Phục hồ</strong>
+            <p>sơn lại xe và phục hồi bề mặt xe bị hư hỏng</p>
+            <strong>⚙️Thay thế phụ tùng </strong>
+            <p>thay thế các phụ tùng hỏng hóc bằng phụ tùng chính hãng</p>
+            <strong>🔍Liểm tra tổng quát</strong>
+            <p>kiểm tra toàn bộ hệ thống xe để đảm bảo hoạt động ổn định</p>
+
+        </ul>
+    </div>
+    <div>
+        <h3> Bảng giá dịch vụ </h3>
+       <table cellpadding="10" cellspacing="0">
+        <tr>
+            <th>Dịch vụ </th>
+            <th>Loại xe </th>
+            <th>Thời gian </th>
+            <th>Giá </th>
+            <th>Bảo hành </th>
+        </tr>
+        <tr>
+            <td>Thay dầu động cơ </td>
+            <td>Xe 4-5 chỗ </td>
+            <td>30 phút </td>
+            <td>350.000đ</td>
+            <td>3 tháng </td>
+        </tr>
+        <tr>
+            <td>Bảo dưỡng định kì </td>
+            <td>Xe 7 chỗ </td>
+            <td>2 giờ </td>
+            <td>1.200.000đ</td>
+            <td>6 tháng </td>
+        </tr>
+        <tr>
+            <td>Sửa chữa động cơ </td>
+            <td>Xe 4-5 chỗ </td>
+            <td>1-2 ngày  </td>
+            <td>Tùy tình trạng </td>
+            <td>12 tháng </td>
+        </tr>
+        <tr>
+            <td>Thay lốp xe (4 bánh)</td>
+            <td>Xe 4-5 chỗ </td>
+            <td>1 giờ  </td>
+            <td>2.800.000đ</td>
+            <td>24 tháng </td>
+        </tr>
+        <tr>
+            <td>Sơn toàn bộ xe</td>
+            <td>Xe 4-5 chỗ </td>
+            <td>3-5 ngày </td>
+            <td>15.000.000đ</td>
+            <td>24 tháng </td>
+        </tr>
+
+       </table>
+    </div>
+    <h3>Đặt lịch hẹn </h3>
+    <form>
+        <input type="text" id="name" name="name" required placeholder="Họ và tên"><br><br>
+        <input type="tel" id="phone" name="phone" required placeholder="Số điện thoại"><br><br>
+        <input type="text" id="text" name="text" cols="50" required placeholder="Loại xe (VD:Honda City 2020)"><br><br>
+        <textarea id="service" name="service" rows="4" cols="50" placeholder="Mô tả vấn đề sửa chữa "></textarea><br><br>
+        <input type="submit" value="Đặt lịch ngay">
+    </form>
+    <footer class="footer">
+                <p>&copy; 2026 AutoCare Garage-Chăm sóc xe chuyên nghiệp•
+                <a href="#">Dịch vụ</a>• 
+                <a href="#">Bảng giá</a>• 
+                <a href="#">Liên hệ</a>
+                </p>
+    </footer>
+</body>
+</html>
